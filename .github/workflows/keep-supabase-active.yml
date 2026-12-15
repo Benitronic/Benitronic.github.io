@@ -2,8 +2,9 @@ name: Keep Supabase active
 
 on:
   schedule:
-    # Diariamente às 09:17 no horário de Brasília (12:17 UTC).
-    - cron: "17 12 * * *"
+    # Quatro execuções diárias, em intervalos de seis horas.
+    # Horários em UTC: 00:17, 06:17, 12:17 e 18:17.
+    - cron: "17 0,6,12,18 * * *"
   workflow_dispatch:
 
 permissions:
